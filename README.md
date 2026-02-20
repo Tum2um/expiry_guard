@@ -1,1 +1,2 @@
 # expiry_guard
+Small retail shops and mini-supermarkets lose money because items expire unnoticed on shelves. Paper notes don’t scale, staff forget, and “first-expire-first-out” isn’t consistently followed. This leads to direct losses from expired stock, customer complaints, and reduced trust. ExpiryGuard is a lightweight, installable PWA that helps shopkeepers record products with expiry dates, automatically highlights what’s expiring soon, and keeps a clean history—working even offline.
